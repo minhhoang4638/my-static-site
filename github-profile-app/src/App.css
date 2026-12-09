@@ -1,0 +1,152 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f4f1e9;
+  color: #25271f;
+  font-family: Arial, sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app {
+  width: min(720px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 64px 0;
+}
+
+h1 {
+  margin-bottom: 8px;
+  color: #52634c;
+  text-align: center;
+}
+
+.subtitle {
+  margin: 0 0 32px;
+  color: #77796f;
+  text-align: center;
+}
+
+.search-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.search-row {
+  display: flex;
+  gap: 10px;
+}
+
+.search-row input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #d8d5cb;
+  border-radius: 5px;
+  background: white;
+}
+
+.search-row button {
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 5px;
+  background: #52634c;
+  color: white;
+  cursor: pointer;
+}
+
+.search-row button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.result {
+  min-height: 220px;
+  margin-top: 24px;
+}
+
+.message {
+  padding: 20px;
+  border-radius: 6px;
+  background: white;
+  color: #55584f;
+  text-align: center;
+}
+
+.profile-card {
+  display: flex;
+  gap: 24px;
+  padding: 28px;
+  border: 1px solid #e3dfd5;
+  border-radius: 8px;
+  background: white;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+}
+
+.profile-info h2 {
+  margin: 0 0 4px;
+}
+
+.login {
+  margin: 0;
+  color: #77796f;
+}
+
+.bio {
+  margin: 18px 0;
+  line-height: 1.5;
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin: 18px 0;
+}
+
+.stats p {
+  margin: 0;
+}
+
+.profile-info a {
+  color: #52634c;
+}
+
+@media (max-width: 520px) {
+  .app {
+    padding-top: 36px;
+  }
+
+  .search-row {
+    flex-direction: column;
+  }
+
+  .profile-card {
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .stats {
+    justify-content: center;
+  }
+}.search-row input {
+  color: #25271f;
+  background: white;
+}.profile-info h2 {
+  color: #25271f;
+}
